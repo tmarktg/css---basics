@@ -1,3 +1,5 @@
+# css---basics
+
 ![anatomy of css ruleset](https://raw.githubusercontent.com/Codecademy/docs/main/media/css-anatomy-1.png)
 
 CSS validator
@@ -20,4 +22,3 @@ Specificity calculator
 https://specificity.keegan.st/
 
 - know why one selector is overruled by another
-# css---basics
