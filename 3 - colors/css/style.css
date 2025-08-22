@@ -1,0 +1,14 @@
+body {
+  font-size: 22px;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  background: papayawhip;
+  color: rgb(0, 0, 0);
+}
+
+/* alpha value from 0 to 1 means transparency */
+p {
+  /* color: rgba(0, 0, 0, 0.5); */
+  /* hexadecimal uses 0 - 9 and a to f */
+  color: #ff0000;
+}
